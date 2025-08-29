@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2D Transform Animations</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      height: 100vh;
+      background: #92dfe7;
+      font-family: Arial, sans-serif;
+    }
+
+    .box {
+      width: 100px;
+      height: 100px;
+      background: rgb(206, 72, 233);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-weight: bold;
+      border-radius: 10px;
+    }
+
+   
+    .box1 {
+      animation: rotateBox 3s linear infinite;
+    }
+    @keyframes rotateBox {
+      0%   { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+  
+    .box2 {
+      animation: scaleBox 2s ease-in-out infinite alternate;
+      background: rgb(223, 8, 133);
+    }
+    @keyframes scaleBox {
+      0%   { transform: scale(1); }
+      100% { transform: scale(1.5); }
+    }
+
+    
+    .box3 {
+      animation: moveBox 3s ease-in-out infinite alternate;
+      background: darkorange;
+    }
+    @keyframes moveBox {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(150px); }
+    }
+
+    
+    .box4 {
+      animation: skewBox 2s ease-in-out infinite alternate;
+      background: royalblue;
+    }
+    @keyframes skewBox {
+      0%   { transform: skew(0deg, 0deg); }
+      100% { transform: skew(20deg, 10deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="box box1">Rotate</div>
+  <div class="box box2">Scale</div>
+  <div class="box box3">Move</div>
+  <div class="box box4">Skew</div>
+</body>
+</html>
